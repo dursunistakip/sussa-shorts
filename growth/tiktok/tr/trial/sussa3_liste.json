@@ -1,0 +1,26 @@
+{
+  "format": "liste",
+  "photo": "moon/MAF_20210525_NOLAMoonrise1.jpg",
+  "photoPos": "52% 40%",
+  "label": "Sussa 3 · Deneme · Burçların aşktaki zaafı",
+  "kicker": "Burç defteri",
+  "hook": "Burçların\naşktaki en\nbüyük zaafı",
+  "sub": "Önce kendi burcunu bul.\nSonra sevgilininkine bak.",
+  "items": [
+    { "sign": 0, "bold": "Sabırsızlık.", "text": "Mesaja üç dakikada cevap gelmezse kafasında ayrılık senaryosu bile yazar." },
+    { "sign": 1, "bold": "Sahiplenmek.", "text": "Sevdiğine “benim” der. Paylaşmak onun için bir seçenek değil." },
+    { "sign": 2, "bold": "Kararsızlık.", "text": "Bugün “sen benim her şeyimsin”, yarın “kafam biraz karışık”." },
+    { "sign": 3, "bold": "Geçmişi bırakamamak.", "text": "Üç yıl önceki kırgınlığı dün olmuş gibi hatırlar." },
+    { "sign": 4, "bold": "Görülmemek.", "text": "Fark edilmediği gün kendini sevilmemiş sayar." },
+    { "sign": 5, "bold": "Fazla düşünmek.", "text": "Tek bir “tamam” mesajını yarım saat yorumlar." },
+    { "sign": 6, "bold": "Hayır diyememek.", "text": "Kırmamak için kendi isteğinden vazgeçer, sonra içten içe yorulur." },
+    { "sign": 7, "bold": "Güvenmemek.", "text": "Sever ama önce sınar. Hem de defalarca." },
+    { "sign": 8, "bold": "Bağlanma korkusu.", "text": "İşler ciddileşince birden “özgürlüğüme düşkünüm” der." },
+    { "sign": 9, "bold": "Söylememek.", "text": "Sever ama dile getirmez. Yaptıklarından anlaşılsın ister." },
+    { "sign": 10, "bold": "Mesafe.", "text": "En yakını bile bazen onun aklından geçeni çözemez." },
+    { "sign": 11, "bold": "Fazla fedakârlık.", "text": "Karşısındakini kurtarmaya çalışırken kendini unutur." }
+  ],
+  "outro": "Seninki\ntuttu mu?",
+  "cta": "Burcunu yorumlara yaz.\nSevgilini etiketlemeyi unutma.",
+  "caption": "Burçların aşktaki en büyük zaafı 💔 Kendi burcunu bul, sonra sevgilininkine bak. Tuttu mu?\n\n#burçlar #burç #astroloji #aşk #ilişkiler #koçburcu #akrepburcu #keşfet #keşfetbeniöneçıkar"
+}

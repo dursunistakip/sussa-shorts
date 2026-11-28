@@ -19,6 +19,7 @@ TEX = {
     "velvet":   ("velour_velvet.jpg", 1500, (0.80, 0.70, 0.78), 1.00),
     "jacquard": ("floral_jacquard.jpg", 2000, (0.85, 0.85, 0.90), 1.00),
     "linen":    ("rough_linen.jpg", 1300, (0.92, 0.92, 0.96), 1.05),
+    "paper":    ("rough_linen.jpg", 1100, (1.0, 0.95, 0.85), 1.32),   # warm cream page (TR burç defteri)
     "satin":    ("crepe_satin.jpg", 1700, (1.0, 0.95, 0.88), 0.95),
     "wood":     ("dark_wood.jpg", 2300, (1.0, 0.95, 0.90), 1.10),
     "cherry":   ("lacquered_cherry_wood.jpg", 2300, (1.0, 0.96, 0.92), 1.00),

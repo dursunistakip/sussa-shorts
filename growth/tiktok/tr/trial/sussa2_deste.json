@@ -1,0 +1,20 @@
+{
+  "format": "deste",
+  "seed": 5,
+  "label": "Sussa 2 · Deneme · Deste seç (Aralık)",
+  "kicker": "Aralık için",
+  "hook": "Bir deste seç",
+  "sub": "Önümüzdeki ay sana ne getiriyor?",
+  "pickNote": "İçinden gelen ilk numarayı aklında tut",
+  "piles": [
+    { "title": "Kalbin yeniden açılıyor", "cards": [36, 17, 37],
+      "text": "Bir süredir kendini kapattın, farkındasın.\nAralık'ta biri o duvarı nazikçe aşacak. Yeni biri de olabilir, barışmayı bekleyen eski biri de. Bu sefer acele etme, sadece kapıyı açık bırak." },
+    { "title": "Emeğin karşılığı geliyor", "cards": [71, 64, 24],
+      "text": "Kimse görmese de çok çalıştın.\nAy ortasına doğru bir haber, bir teklif ya da beklediğin bir ödeme geliyor. Küçük görünse de büyüyecek bir kapı bu. Hayır demeden önce iki kez düşün." },
+    { "title": "Önce dinlen, sonra parla", "cards": [9, 53, 19],
+      "text": "Yoruldun ve bunu kimseye söylemedin.\nAyın ilk yarısı kendine dönme zamanı: biraz yalnızlık, biraz uyku, biraz sessizlik. Yılın son günlerinde ise içini ısıtan bir aydınlık seni bekliyor." }
+  ],
+  "outro": "Hangi desteyi\nseçtin?",
+  "cta": "Numaranı yorumlara yaz, geleni birlikte konuşalım",
+  "caption": "Bir deste seç: Aralık sana ne getiriyor? 🔮 Hangi numarayı seçtiğini yorumlara yaz.\n\n#tarot #tarotfalı #kartseç #destesec #aralık #fal #keşfet #keşfetbeniöneçıkar"
+}
