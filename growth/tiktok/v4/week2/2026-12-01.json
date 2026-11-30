@@ -1,0 +1,411 @@
+{
+ "caption": "the zodiac signs as paintings from a real museum 🖼️ which one is you? #zodiacsigns #astrology #arthistory #classicalart #zodiacmemes",
+ "slides": [
+  {
+   "bg": {
+    "img": "art/aic_11723.jpg",
+    "fit": "cover",
+    "pos": "35% 50%",
+    "dim": 0.15
+   },
+   "t": [
+    {
+     "top": 230,
+     "s": "the zodiac signs<br>as paintings from a real museum",
+     "k": "box"
+    },
+    {
+     "top": 470,
+     "s": "#8 is too real",
+     "k": "smdk"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_111618.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "aries",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "“just asking a question”<br>in the group project",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "The Battle of Zama",
+    "artist": "After Cornelis Cort",
+    "date": "After 1567",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_44065.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "taurus",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "after saying<br>“i'm not even hungry”",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Just Dessert",
+    "artist": "William Michael Harnett",
+    "date": "1891",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_111657.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "gemini",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "gemini and the other gemini.<br>you never know who's coming today",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Double Portrait: Two Women",
+    "artist": "British",
+    "date": "c. 1845",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_497.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "cancer",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "when you mention<br>you skipped lunch",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "A Mother Feeding her Child (The Happy Mother)",
+    "artist": "Willem van Mieris",
+    "date": "1707",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_46388.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "leo",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "walking into a room<br>they've been in 400 times",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Model for a Statue of Louis XV",
+    "artist": "Jean-Baptiste Lemoyne II",
+    "date": "1746–48",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_14647.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "virgo",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "quietly redoing<br>the thing you “fixed”",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Young Woman Sewing",
+    "artist": "Pierre-Auguste Renoir",
+    "date": "1879",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_11723.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "libra",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "“ready in 5 minutes”<br>(it's been an hour)",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Woman at Her Toilette",
+    "artist": "Berthe Morisot",
+    "date": "1875–80",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_28868.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "scorpio",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "“i'll tell you later”<br>(they will not)",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Woman and Child (Silence)",
+    "artist": "Auguste Boulard, the Elder",
+    "date": "1855/60",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_81503.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "sagittarius",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "on a “relaxing”<br>solo trip",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Arab Horseman Attacked by a Lion",
+    "artist": "Eugène Delacroix",
+    "date": "1849–50",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_80089.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "capricorn",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "their idea of<br>a fun weekend",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Bureau Secretary",
+    "artist": "David Roentgen",
+    "date": "c. 1775",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_267785.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "aquarius",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "explaining their theory<br>about the universe at 2am",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Tycho Brahe, Astronomer",
+    "artist": "Jacques de Gheyn, II",
+    "date": "c. 1595",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "color": "#24201c",
+    "grad": "radial-gradient(ellipse at 50% 45%, rgba(255,235,200,.10), rgba(0,0,0,.35) 70%)"
+   },
+   "pic": {
+    "img": "art/aic_133859.jpg",
+    "top": 470,
+    "h": 980,
+    "w": 940
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "pisces",
+     "k": "pl"
+    },
+    {
+     "top": 230,
+     "s": "rereading<br>texts from 2019",
+     "k": "sm"
+    }
+   ],
+   "label": {
+    "title": "Lady Reading the Letters of Heloise and Abelard",
+    "artist": "Bernard d'Agescy",
+    "date": "c. 1780",
+    "src": "ART INSTITUTE OF CHICAGO · PUBLIC DOMAIN"
+   }
+  },
+  {
+   "bg": {
+    "img": "art/aic_111618.jpg",
+    "fit": "cover",
+    "pos": "50% 40%",
+    "blur": 8,
+    "dim": 0.45
+   },
+   "t": [
+    {
+     "top": 640,
+     "s": "which one<br>is you?",
+     "k": "big"
+    },
+    {
+     "top": 920,
+     "s": "comment your sign 👇<br>send it to the friend who's virgo",
+     "k": "sm"
+    },
+    {
+     "top": 1400,
+     "s": "sussa · tarot & horoscope",
+     "k": "plsm"
+    }
+   ]
+  }
+ ]
+}
