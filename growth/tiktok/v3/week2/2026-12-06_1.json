@@ -1,0 +1,42 @@
+{
+ "format": "pick",
+ "tex": "cherry",
+ "seed": 161,
+ "light": [
+  880,
+  250
+ ],
+ "hook": "pick a pile.<br>who's thinking about you right now",
+ "piles": [
+  {
+   "title": "someone you helped once",
+   "cards": [
+    69,
+    45,
+    3
+   ],
+   "text": "you were there for them when it mattered. they still remember, and they're grateful. expect a kind message."
+  },
+  {
+   "title": "someone who almost said it",
+   "cards": [
+    47,
+    6,
+    56
+   ],
+   "text": "they had the words ready and backed out. they're still thinking about what would have happened."
+  },
+  {
+   "title": "someone who admires you from a distance",
+   "cards": [
+    34,
+    72,
+    32
+   ],
+   "text": "they watch how you handle things and quietly look up to you. you're someone's 'goals' and don't know it."
+  }
+ ],
+ "outro": "which pile<br>was yours?",
+ "cta": "comment 1, 2 or 3<br>and who came to mind",
+ "caption": "pick a pile: who's thinking about you right now 💭 #tarot #pickapile #tarotreading #lovereading #tarottok"
+}
