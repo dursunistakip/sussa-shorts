@@ -1,0 +1,157 @@
+{
+ "caption": "your sun sign is only 1/3 of you: sun, moon and rising explained ☀️🌙⬆️ comment your big 3 #astrology #big3 #moonsign #risingsign #astrologytiktok",
+ "slides": [
+  {
+   "bg": {
+    "color": "#1d1a2e"
+   },
+   "t": [
+    {
+     "top": 520,
+     "s": "your sun sign<br>is only 1/3 of you",
+     "k": "big"
+    },
+    {
+     "top": 820,
+     "s": "here's the other 2/3 (save this)",
+     "k": "smdk"
+    }
+   ],
+   "pic": {
+    "img": "app/en_05_big3.png",
+    "top": 1000,
+    "h": 860,
+    "w": 560,
+    "frame": false,
+    "radius": 34,
+    "shadow": 0.35
+   }
+  },
+  {
+   "bg": {
+    "color": "#e9dfcf"
+   },
+   "t": [
+    {
+     "top": 260,
+     "s": "1. sun = who you are",
+     "k": "box"
+    },
+    {
+     "top": 1150,
+     "s": "your core: what drives you and what makes you proud. the sign everyone knows, from your birthday.",
+     "k": "sm"
+    }
+   ],
+   "pic": {
+    "img": "app/big3_sun.png",
+    "top": 520,
+    "h": 520,
+    "w": 960,
+    "frame": false,
+    "radius": 34,
+    "shadow": 0.35
+   }
+  },
+  {
+   "bg": {
+    "color": "#1d1a2e"
+   },
+   "t": [
+    {
+     "top": 260,
+     "s": "2. moon = how you feel",
+     "k": "box"
+    },
+    {
+     "top": 1150,
+     "s": "how you react, what calms you down, what you need on a bad day. the moon changes sign every 2.5 days.",
+     "k": "sm"
+    }
+   ],
+   "pic": {
+    "img": "app/big3_moon.png",
+    "top": 520,
+    "h": 520,
+    "w": 960,
+    "frame": false,
+    "radius": 34,
+    "shadow": 0.35
+   }
+  },
+  {
+   "bg": {
+    "color": "#e9dfcf"
+   },
+   "t": [
+    {
+     "top": 260,
+     "s": "3. rising = how you come across",
+     "k": "box"
+    },
+    {
+     "top": 1150,
+     "s": "the first impression you give. it changes every 2 hours, so you need your birth time for this one.",
+     "k": "sm"
+    }
+   ],
+   "pic": {
+    "img": "app/big3_rising.png",
+    "top": 520,
+    "h": 520,
+    "w": 960,
+    "frame": false,
+    "radius": 34,
+    "shadow": 0.35
+   }
+  },
+  {
+   "bg": {
+    "color": "#a84f35"
+   },
+   "t": [
+    {
+     "top": 200,
+     "s": "together they explain why two libras can feel nothing alike",
+     "k": "box"
+    }
+   ],
+   "pic": {
+    "img": "app/en_07_natal.png",
+    "top": 560,
+    "h": 1180,
+    "w": 700,
+    "frame": false,
+    "radius": 34,
+    "shadow": 0.35
+   }
+  },
+  {
+   "bg": {
+    "color": "#1d1a2e"
+   },
+   "t": [
+    {
+     "top": 520,
+     "s": "how to find yours",
+     "k": "pl"
+    },
+    {
+     "top": 640,
+     "s": "you need your birth date, time and city. any birth chart calculator works. we made a free one: the sussa app, link in bio",
+     "k": "sm"
+    },
+    {
+     "top": 1100,
+     "s": "comment your big 3 👇<br>sun, moon, rising",
+     "k": "box"
+    },
+    {
+     "top": 1500,
+     "s": "sussa · tarot & horoscope",
+     "k": "plsm"
+    }
+   ]
+  }
+ ]
+}

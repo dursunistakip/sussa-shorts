@@ -1,0 +1,190 @@
+{
+ "caption": "why you'll never see orion and the scorpion in the sky together 🏹🦂 the myth the sky still acts out #orion #scorpio #mythology #astronomy #storytime",
+ "slides": [
+  {
+   "bg": {
+    "img": "nasa/PIA01322.jpg",
+    "pos": "50% 50%",
+    "dim": 0.1
+   },
+   "t": [
+    {
+     "top": 300,
+     "s": "why you'll never see orion and the scorpion in the sky at the same time",
+     "k": "box"
+    },
+    {
+     "top": 650,
+     "s": "an ancient story the sky still acts out",
+     "k": "smdk"
+    },
+    {
+     "top": 1760,
+     "s": "the heart of the orion nebula · nasa / jpl-caltech / stsci",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "met/durer_orion.jpg",
+    "pos": "50% 50%",
+    "fit": "cover",
+    "color": "#efe6d2"
+   },
+   "t": [
+    {
+     "top": 230,
+     "s": "orion was the greatest hunter in greek myth",
+     "k": "dk"
+    },
+    {
+     "top": 1450,
+     "s": "and he would not stop talking about it",
+     "k": "smdk"
+    },
+    {
+     "top": 1760,
+     "s": "albrecht dürer, star maps, 1515 · the met, public domain",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/PIA05546_b.jpg",
+    "pos": "50% 50%",
+    "dim": 0.15
+   },
+   "t": [
+    {
+     "top": 330,
+     "s": "he bragged he would hunt down every animal on earth",
+     "k": "box"
+    },
+    {
+     "top": 1760,
+     "s": "the stars of orion, photographed from mars · nasa / jpl",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "met/durer_scorpio.jpg",
+    "pos": "50% 50%",
+    "fit": "cover",
+    "color": "#efe6d2"
+   },
+   "t": [
+    {
+     "top": 230,
+     "s": "so the earth goddess sent the smallest hunter she had",
+     "k": "dk"
+    },
+    {
+     "top": 1450,
+     "s": "a scorpion",
+     "k": "dk"
+    },
+    {
+     "top": 1760,
+     "s": "albrecht dürer, star maps, 1515 · the met, public domain",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/PIA13128.jpg",
+    "pos": "50% 50%",
+    "dim": 0.15
+   },
+   "t": [
+    {
+     "top": 330,
+     "s": "one sting.<br>the great hunter fell",
+     "k": "box"
+    },
+    {
+     "top": 1760,
+     "s": "a star nursery in scorpius · nasa / jpl-caltech / wise",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "met/met_358366.jpg",
+    "pos": "50% 50%",
+    "fit": "contain",
+    "color": "#efe6d2"
+   },
+   "t": [
+    {
+     "top": 150,
+     "s": "zeus put them both in the sky, on opposite sides, so they could never fight again",
+     "k": "smdk"
+    },
+    {
+     "top": 1760,
+     "s": "albrecht dürer, star maps, 1515 · the met, public domain",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/PIA14874.jpg",
+    "pos": "50% 50%",
+    "dim": 0.15
+   },
+   "t": [
+    {
+     "top": 300,
+     "s": "and the sky still plays it out",
+     "k": "box"
+    },
+    {
+     "top": 1250,
+     "s": "when the scorpion rises in the east, orion sinks in the west. they never share the sky.",
+     "k": "sm"
+    },
+    {
+     "top": 1760,
+     "s": "dust in the constellation scorpius · nasa / jpl-caltech / wise",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/PIA01322.jpg",
+    "blur": 8,
+    "dim": 0.5
+   },
+   "t": [
+    {
+     "top": 450,
+     "s": "right now it's orion's season",
+     "k": "pl"
+    },
+    {
+     "top": 590,
+     "s": "look up tonight: 3 bright stars in a row, his belt. the scorpion is hiding in the sun's glare.",
+     "k": "sm"
+    },
+    {
+     "top": 1000,
+     "s": "follow for more stories written in the stars ✨<br>scorpios, anything to say? 😏",
+     "k": "sm"
+    },
+    {
+     "top": 1450,
+     "s": "sussa · tarot & horoscope",
+     "k": "plsm"
+    }
+   ]
+  }
+ ]
+}

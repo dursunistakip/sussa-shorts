@@ -1,0 +1,186 @@
+{
+ "caption": "set an alarm for saturday 🌙✨ the moon and venus sit side by side before sunrise (dec 5) #venus #moon #astronomy #nightsky #astrology",
+ "slides": [
+  {
+   "bg": {
+    "img": "nasa/NHQ202605180004.jpg",
+    "pos": "50% 30%",
+    "fit": "cover",
+    "dim": 0,
+    "color": "#000"
+   },
+   "t": [
+    {
+     "top": 260,
+     "s": "set an alarm<br>for saturday morning",
+     "k": "box"
+    },
+    {
+     "top": 500,
+     "s": "dec 5: the moon and venus sit side by side before sunrise",
+     "k": "smdk"
+    },
+    {
+     "top": 1750,
+     "s": "photo: nasa",
+     "k": "plsm"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/NHQ202605180001.jpg",
+    "pos": "50% 50%",
+    "fit": "contain",
+    "dim": 0,
+    "color": "#0c2442"
+   },
+   "t": [
+    {
+     "top": 300,
+     "s": "it looks like this",
+     "k": "box"
+    },
+    {
+     "top": 1300,
+     "s": "a real moon + venus pairing, photographed by nasa this may. venus is the dot on the left",
+     "k": "plsm"
+    },
+    {
+     "top": 1750,
+     "s": "photo: nasa",
+     "k": "plsm"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/NHQ202605180003.jpg",
+    "pos": "50% 40%",
+    "fit": "cover",
+    "dim": 0.1,
+    "color": "#000"
+   },
+   "t": [
+    {
+     "top": 230,
+     "s": "where to look",
+     "k": "box"
+    },
+    {
+     "top": 360,
+     "s": "east, about 1 hour before sunrise. a thin crescent moon and the brightest “star” right next to it",
+     "k": "sm"
+    },
+    {
+     "top": 1750,
+     "s": "photo: nasa",
+     "k": "plsm"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/venus_PIA23791.jpg",
+    "pos": "50% 50%",
+    "fit": "contain",
+    "dim": 0,
+    "color": "#000"
+   },
+   "t": [
+    {
+     "top": 220,
+     "s": "that “star” is venus",
+     "k": "box"
+    },
+    {
+     "top": 1450,
+     "s": "the brightest thing in the night sky after the moon. its clouds reflect most of the sunlight that hits them",
+     "k": "sm"
+    },
+    {
+     "top": 1750,
+     "s": "mariner 10 · nasa / jpl",
+     "k": "plsm"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/PIA14935.jpg",
+    "pos": "50% 50%",
+    "fit": "contain",
+    "dim": 0,
+    "color": "#000"
+   },
+   "t": [
+    {
+     "top": 220,
+     "s": "it's so bright, cassini saw it from saturn",
+     "k": "box"
+    },
+    {
+     "top": 1450,
+     "s": "the tiny bright dot between the rings is venus",
+     "k": "smdk"
+    },
+    {
+     "top": 1750,
+     "s": "cassini · nasa / jpl / space science institute",
+     "k": "plsm"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/PIA23899.jpg",
+    "pos": "50% 62%",
+    "fit": "contain",
+    "dim": 0,
+    "color": "#000"
+   },
+   "t": [
+    {
+     "top": 160,
+     "s": "and curiosity photographed it from mars",
+     "k": "box"
+    },
+    {
+     "top": 1750,
+     "s": "curiosity rover · nasa / jpl-caltech",
+     "k": "plsm"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "img": "nasa/NHQ202605180001.jpg",
+    "pos": "62% 50%",
+    "blur": 6,
+    "dim": 0.4
+   },
+   "t": [
+    {
+     "top": 520,
+     "s": "on saturday both are in scorpio",
+     "k": "pl"
+    },
+    {
+     "top": 700,
+     "s": "venus moves into scorpio on friday and stays until jan 7: love gets deeper and more honest",
+     "k": "sm"
+    },
+    {
+     "top": 1080,
+     "s": "follow for what it means for your sign 💋<br>comment where you're watching from",
+     "k": "sm"
+    },
+    {
+     "top": 1500,
+     "s": "sussa · tarot & horoscope",
+     "k": "plsm"
+    }
+   ]
+  }
+ ]
+}
