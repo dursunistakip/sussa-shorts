@@ -24,10 +24,13 @@ const msg = (text) => call("sendMessage", { method: "POST", headers: { "content-
   body: JSON.stringify({ chat_id: chat, text, parse_mode: "HTML" }) });
 async function album(dir) {
   const files = fs.readdirSync(dir).filter((f) => /^\d+\.(jpg|png)$/.test(f)).sort();
-  const fd = new FormData(); fd.append("chat_id", chat);
-  fd.append("media", JSON.stringify(files.map((f, i) => ({ type: "photo", media: `attach://p${i}` }))));
-  files.forEach((f, i) => fd.append(`p${i}`, new Blob([fs.readFileSync(path.join(dir, f))], { type: f.endsWith(".png") ? "image/png" : "image/jpeg" }), f));
-  await call("sendMediaGroup", { method: "POST", body: fd });
+  // Telegram albums hold at most 10 photos: longer slideshows go out as several albums, in order
+  for (let k = 0; k < files.length; k += 10) {
+    const part = files.slice(k, k + 10), fd = new FormData(); fd.append("chat_id", chat);
+    fd.append("media", JSON.stringify(part.map((f, i) => ({ type: "photo", media: `attach://p${i}` }))));
+    part.forEach((f, i) => fd.append(`p${i}`, new Blob([fs.readFileSync(path.join(dir, f))], { type: f.endsWith(".png") ? "image/png" : "image/jpeg" }), f));
+    await call("sendMediaGroup", { method: "POST", body: fd });
+  }
   return files.length;
 }
 
