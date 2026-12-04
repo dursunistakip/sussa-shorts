@@ -1,0 +1,42 @@
+{
+ "format": "pick",
+ "tex": "floor",
+ "seed": 181,
+ "light": [
+  180,
+  260
+ ],
+ "hook": "new moon in sagittarius on wednesday.<br>pick a pile: what to start this week",
+ "piles": [
+  {
+   "title": "a plan to get away",
+   "cards": [
+    23,
+    29,
+    61
+   ],
+   "text": "the trip, the move, the change of scenery. the sagittarius new moon loves a fresh start away from routine. book it or start saving."
+  },
+  {
+   "title": "learning the thing you keep putting off",
+   "cards": [
+    74,
+    66,
+    71
+   ],
+   "text": "a course, a language, a skill. start with 10 minutes a day. by spring you'll be proud of yourself."
+  },
+  {
+   "title": "saying what you really believe",
+   "cards": [
+    27,
+    11,
+    50
+   ],
+   "text": "stop softening your opinions to keep everyone comfortable. the people who matter will respect it."
+  }
+ ],
+ "outro": "which pile<br>was yours?",
+ "cta": "comment 1, 2 or 3<br>and set your intention 🌑",
+ "caption": "new moon in sagittarius this week 🌑 pick a pile: what to start #newmoon #pickapile #tarot #newmoonintentions #tarottok"
+}

@@ -37,7 +37,7 @@ def month_slide(m, img, txt):
             "html": STYLE + f"""<div style="position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)">
               <div style="font:600 58px/1.2 TT;margin-bottom:56px">{m}</div><div style="font:600 56px/1.32 TT">{txt}</div></div>"""}
 posts["2026-12-07"] = ({
-  "caption": "a woman's birth month says everything about her 💫\n\n💫💫💫 #birthmonth #zodiac #astrology #horoscope #zodiacsigns #womenempowerment #fyp #foryou",
+  "caption": "a woman's birth month says everything about her 💫\n\n💫💫💫 #birthmonth #zodiac #astrology #horoscope #zodiacsigns",
   "slides": [{"bg": {"img": W3 + "yw_7.jpg", "pos": "50% 30%", "dim": .3},
               "html": STYLE + """<div style="position:absolute;left:80px;right:80px;top:820px;text-align:center;color:#fff;font:600 64px/1.25 TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)">A woman's birth month<br>says everything about her.</div>"""}]
             + [month_slide(*m) for m in months]
@@ -88,7 +88,7 @@ L = [
    <div style="font:700 76px/1.15 Fr">which one is<br>so you? 👇</div><div style="font:500 44px/1.4 TT;margin-top:60px">send this to your group chat</div>
    <div style="font:500 36px/1.4 TT;margin-top:300px;opacity:.85">free daily horoscope: Sussa app · link in bio</div></div>"""},
 ]
-posts["2026-12-08"] = ({"caption": "zodiac signs explained in 9 lists 📋 which one is so you?\n\n#fyp #zodiac #zodiacsigns #astrology #foryou #zodiacmemes #horoscope",
+posts["2026-12-08"] = ({"caption": "zodiac signs explained in 9 lists 📋 which one is so you?\n\n#zodiacsigns #zodiac #astrology #horoscope #zodiacmemes",
                         "slides": L},
   "TEST 9 · VİRAL FORMAT KOPYASI: tek karede 12 burç listeleri (Vanesa/kherally, 1 milyon beğeni, 187 bin kaydetme). 9 liste: 3 sıralama (tartışma çıkarır) + 4 liste + 2 eşleştirme + yorum karesi. Metinler bizim.\n"
   "Ses: ticari kütüphaneden hareketli, trend pop.\n"
@@ -102,7 +102,7 @@ def fh(sign, face, heart):
     pic = lambda img, top, pos: f"""<img src="{U(W3 + img + '.jpg')}" style="position:absolute;left:520px;top:{top}px;width:480px;height:540px;object-fit:cover;object-position:{pos}">"""
     lab = lambda t, top: f"""<div style="position:absolute;left:50px;width:470px;top:{top}px;color:#111;font:800 {60 if len(t) < 14 else 50}px/1.1 TT;white-space:nowrap">{t} :</div>"""
     return {"bg": {"color": "#fbfbfa"}, "html": STYLE + lab(sign.capitalize() + " face", 520) + pic(face, 300, "50% 22%") + lab(sign.capitalize() + " heart", 1240) + pic(heart, 1000, "50% 50%")}
-posts["2026-12-09"] = ({"caption": "Swipeee➡️✨\nzodiac signs as museum statues\n\n#viral #foryou #fyp #zodiac #horoscope #zodiacsigns",
+posts["2026-12-09"] = ({"caption": "Swipeee➡️✨\nzodiac signs as museum statues\n\n#zodiacsigns #zodiac #horoscope #astrology #zodiacmemes",
                         "slides": [fh(*x) for x in FH]},
   "TEST 10 · VİRAL FORMAT KOPYASI: \"X face / X heart\" (nstenkka, 472 bin). Ünlü yüzü yerine gerçek müze büstleri (AIC, kamu malı), kalp yerine gerçek kalp fotoğrafları (Pixabay). Kapak yok, ilk kare direkt Akrep (orijinaldeki gibi).\n"
   "Ses: ticari kütüphaneden sakin, rüya gibi bir parça.\n"
@@ -160,7 +160,7 @@ S.append({"bg": {"img": W3 + "trav_1.jpg", "pos": "50% 50%", "blur": 6, "dim": .
   "html": STYLE + """<div style="position:absolute;left:80px;right:80px;top:600px;text-align:center;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.7)">
    <div style="font:400 64px/1.2 Fr">Sagittarius season<br>Nov 22 – Dec 21</div><div style="font:700 60px/1.3 TT;margin-top:70px">tag the sagittarius you'd<br>travel the world with 🏹</div>
    <div style="font:500 36px/1.4 TT;margin-top:320px;opacity:.85">your full chart, free: Sussa app · link in bio</div></div>"""})
-posts["2026-12-10"] = ({"caption": "♐\n\n#foryoupage #fyp #zodiac #zodiacsigns #sagittarius #♐ #sagittariusseason #sagittariusgirls #facts #horoscope",
+posts["2026-12-10"] = ({"caption": "♐\n\n#sagittarius #sagittariusseason #zodiacsigns #zodiac #horoscope",
                         "slides": S},
   "TEST 11 · VİRAL FORMAT KOPYASI: tek burç dosyası (horoscopeboss Leo, 600 bin beğeni, 40 bin paylaşım). Yay sezonu (22 Kas – 21 Ara) olduğu için Yay. Kolaj kapak, siluet etrafında özellikler, iki yüz, güçlü/zayıf, turn ons/offs, aşk, uyum, etiketle karesi.\n"
   "Ses: ticari kütüphaneden kendinden emin, havalı bir parça.\n"
@@ -173,7 +173,7 @@ def flag(name, color, signs, imgs):
     return {"bg": {"color": color}, "html": STYLE + grid + f"""
       <div style="position:absolute;left:0;right:0;top:880px;text-align:center;font:800 130px/1 TT;color:{fill};-webkit-text-stroke:9px {'#000' if color == '#000' else '#fff'};paint-order:stroke fill">{name}</div>
       <div class="stroke" style="position:absolute;left:60px;right:60px;top:1030px;text-align:center;font:800 58px/1.2 TT;-webkit-text-stroke:8px #000">{signs}</div>"""}
-posts["2026-12-11"] = ({"caption": "which flag is your sign? 🚩🟩🏴\n\n#fyp #zodiacsigns #redflags #greenflags #blackflag #zodiac #horoscope #zodiacfacts #astrologysigns #redflag #greenflag #starsigns #foryou",
+posts["2026-12-11"] = ({"caption": "which flag is your sign? 🚩🟩🏴\n\n#zodiacsigns #redflags #greenflags #zodiac #horoscope",
   "slides": [flag("Red Flag", "#e53935", "GEMINI, SCORPIO<br>ARIES, LEO", ["port_1", "port_6", "lady_0", "yw_4"]),
              flag("Green Flag", "#22c55e", "CANCER, TAURUS<br>LIBRA, PISCES", ["yw_10", "yw_3", "port_8", "lady_14"]),
              flag("Black Flag", "#000", "CAPRICORN, AQUARIUS<br>SAGITTARIUS, VIRGO", ["yw_2", "port_13", "port_9", "lady_6"])]},
@@ -196,7 +196,7 @@ def city(i, sign, c, why, a, b):
       <div style="position:absolute;left:30px;right:30px;top:0;height:1920px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
         <div class="stroke" style="font:italic 800 {min(96, int(1700 / (len(sign + c) + 5)))}px/1.05 TT;white-space:nowrap"><span class="gl">{g(sign)}</span> {sign} – {c}</div>
         <div class="stroke" style="margin-top:22px;font:italic 700 50px/1.2 TT;-webkit-text-stroke:7px #000">{why}</div></div>"""}
-posts["2026-12-12"] = ({"caption": "zodiac signs as cities 🌍 which one would you move to?\n\n#zodiacsigns #horoscope #travel #zodiac #fyp #astrology #travelgoals",
+posts["2026-12-12"] = ({"caption": "zodiac signs as cities 🌍 which one would you move to?\n\n#zodiacsigns #zodiac #horoscope #travel #astrology",
                         "slides": [city(i, *c) for i, c in enumerate(CITIES)]},
   "TEST 13 · VİRAL FORMAT KOPYASI: \"zodiac signs as X\" (Pitbull şarkıları, 673 bin). Ünlü yerine şehirler, her burca 2 gerçek fotoğraf (Pixabay), ortada konturlu italik yazı. Kapak yok, başlık ilk karenin tepesinde.\n"
   "Ses: ticari kütüphaneden yaz/seyahat havasında bir parça.\n"
