@@ -94,19 +94,31 @@ posts["2026-12-08"] = ({"caption": "zodiac signs explained in 9 lists 📋 which
   "Ses: ticari kütüphaneden hareketli, trend pop.\n"
   "Sabit yorum: \"which list was the most accurate for your sign? 👀\"")
 
-# ------------------------------------------------------------------ 12-09  face / heart (nstenkka format), statues instead of celebrities
-FH = [("scorpio", "bust_12", "h_thorn_2"), ("libra", "bust_5", "h_roses_3"), ("gemini", "bust_2", "h_stone_3"), ("taurus", "bust_3", "h_cake_3"),
-      ("aries", "bust_6", "h_fire_5"), ("cancer", "bust_9", "h_knit_0"), ("leo", "bust_1", "h_gold_7"), ("virgo", "bust_0", "h_puzzle_3"),
-      ("sagittarius", "mhead_14", "h_compass_1"), ("capricorn", "bust_7", "h_stone_5"), ("aquarius", "mhead_17", "h_stone_2"), ("pisces", "mhead_16", "h_water_0")]
-def fh(sign, face, heart):
-    pic = lambda img, top, pos: f"""<img src="{U(W3 + img + '.jpg')}" style="position:absolute;left:520px;top:{top}px;width:480px;height:540px;object-fit:cover;object-position:{pos}">"""
-    lab = lambda t, top: f"""<div style="position:absolute;left:50px;width:470px;top:{top}px;color:#111;font:800 {60 if len(t) < 14 else 50}px/1.1 TT;white-space:nowrap">{t} :</div>"""
-    return {"bg": {"color": "#fbfbfa"}, "html": STYLE + lab(sign.capitalize() + " face", 520) + pic(face, 300, "50% 22%") + lab(sign.capitalize() + " heart", 1240) + pic(heart, 1000, "50% 50%")}
-posts["2026-12-09"] = ({"caption": "Swipeee➡️✨\nzodiac signs as museum statues\n\n#zodiacsigns #zodiac #horoscope #astrology #zodiacmemes",
+# ------------------------------------------------------------------ 12-09  face / heart (nstenkka format)
+# v2 (2026-12-06, owner: statues boring, heart pictures meant nothing): the joke is the CONTRAST. Face = a real
+# expressive portrait (Pixabay), heart = one picture whose meaning lands instantly (kitten, volcano, shattered glass...).
+FH = [("scorpio", "f_stare_11", "50% 40%", "h_kitten_6"),    # deadly stare / kittens in a blanket
+      ("libra", "f_smile_1", "50% 20%", "h_glass_6"),         # perfect smile / shattered glass
+      ("taurus", "f_calm_3", "50% 30%", "h_volcano_2"),       # calm coffee / erupting volcano
+      ("aries", "f_fierce_1", "50% 30%", "h_puppy_0"),        # screaming boxer / puppy
+      ("cancer", "f_cold_1", "50% 30%", "h_teddy_2"),         # tough sunglasses / lonely teddy
+      ("gemini", "f_laugh_0", "50% 30%", "h_tornado_8|88% 50%"),      # party laugh / tornado
+      ("leo", "f_glam_0", "50% 25%", "h_cub_5"),              # glam queen / tiny scared cub
+      ("virgo", "f_judge_0", "50% 35%", "h_yarn_8"),          # judging you / a mess of tangled thoughts
+      ("capricorn", "f_boss_7", "50% 25%", "h_fire_7"),       # stone-cold boss / warm fireplace
+      ("aquarius", "f_blank_5", "50% 30%", "h_galaxy_6"),     # blank stare / a whole galaxy
+      ("sagittarius", "f_wild_0", "50% 25%", "h_road_0"),     # loudest laugh / empty foggy road
+      ("pisces", "f_dream_1", "50% 35%", "h_ocean_7")]        # soft dreamer / storm at sea
+def fh(sign, face, fpos, heart):
+    himg, hpos = (heart.split("|") + ["50% 50%"])[:2]   # "name|x% y%" sets the crop
+    pic = lambda img, top, pos: f"""<img src="{U(W3 + 'fh2_' + img + '.jpg')}" style="position:absolute;left:500px;top:{top}px;width:520px;height:620px;object-fit:cover;object-position:{pos};border-radius:6px">"""
+    lab = lambda t, top: f"""<div style="position:absolute;left:50px;width:440px;top:{top}px;color:#111;font:800 {60 if len(t) < 14 else 50}px/1.1 TT;white-space:nowrap">{t} :</div>"""
+    return {"bg": {"color": "#fbfbfa"}, "html": STYLE + lab(sign.capitalize() + " face", 540) + pic(face, 240, fpos) + lab(sign.capitalize() + " heart", 1240) + pic(himg, 940, hpos)}
+posts["2026-12-09"] = ({"caption": "Swipeee➡️✨\nthe face they show vs the heart they hide\n\n#zodiacsigns #zodiac #horoscope #astrology #zodiacmemes",
                         "slides": [fh(*x) for x in FH]},
-  "TEST 10 · VİRAL FORMAT KOPYASI: \"X face / X heart\" (nstenkka, 472 bin). Ünlü yüzü yerine gerçek müze büstleri (AIC, kamu malı), kalp yerine gerçek kalp fotoğrafları (Pixabay). Kapak yok, ilk kare direkt Akrep (orijinaldeki gibi).\n"
+  "TEST 10 v2 · VİRAL FORMAT: \"X face / X heart\" (nstenkka, 472 bin). Espri zıtlıkta: yüz = ifadesi güçlü gerçek portre (Pixabay), kalp = anlamı anında okunan tek görsel (yavru kedi, volkan, kırık cam...). Kapak yok, ilk kare direkt Akrep.\n"
   "Ses: ticari kütüphaneden sakin, rüya gibi bir parça.\n"
-  "Sabit yorum: \"which heart is yours? 🫀\"")
+  "Sabit yorum: \"be honest, which one is you? 👀\"")
 
 # ------------------------------------------------------------------ 12-10  one-sign dossier (horoscopeboss format), Sagittarius season
 SAG = "#3b2a5c"
