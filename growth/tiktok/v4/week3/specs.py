@@ -114,7 +114,7 @@ def fh(sign, face, fpos, heart):
     pic = lambda img, top, pos: f"""<img src="{U(W3 + 'fh2_' + img + '.jpg')}" style="position:absolute;left:500px;top:{top}px;width:520px;height:620px;object-fit:cover;object-position:{pos};border-radius:6px">"""
     lab = lambda t, top: f"""<div style="position:absolute;left:50px;width:440px;top:{top}px;color:#111;font:800 {60 if len(t) < 14 else 50}px/1.1 TT;white-space:nowrap">{t} :</div>"""
     return {"bg": {"color": "#fbfbfa"}, "html": STYLE + lab(sign.capitalize() + " face", 540) + pic(face, 240, fpos) + lab(sign.capitalize() + " heart", 1240) + pic(himg, 940, hpos)}
-posts["2026-12-09"] = ({"caption": "Swipeee➡️✨\nthe face they show vs the heart they hide\n\n#zodiacsigns #zodiac #horoscope #astrology #zodiacmemes",
+posts["2026-12-09"] = ({"caption": "Swipeee➡️✨\nthe face they show vs the heart they hide\nDM me SUSSA for your free reading 🔮\n\n#zodiacsigns #zodiac #horoscope #astrology #zodiacmemes",
                         "slides": [fh(*x) for x in FH]},
   "TEST 10 v2 · VİRAL FORMAT: \"X face / X heart\" (nstenkka, 472 bin). Espri zıtlıkta: yüz = ifadesi güçlü gerçek portre (Pixabay), kalp = anlamı anında okunan tek görsel (yavru kedi, volkan, kırık cam...). Kapak yok, ilk kare direkt Akrep.\n"
   "Ses: ticari kütüphaneden sakin, rüya gibi bir parça.\n"
