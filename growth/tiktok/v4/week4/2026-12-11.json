@@ -1,204 +1,118 @@
 {
- "caption": "pick one: real 3,000-year-old amulets and your message for this week 🧿\nDM me SUSSA for your free reading 🔮\n\n#pickone #pickacard #ancientegypt #history #tarottok",
+ "caption": "a man's birth month says everything about him 💫\nDM me SUSSA for your free reading 🔮\n\n#birthmonth #zodiac #astrology #horoscope #zodiacsigns",
  "slides": [
   {
    "bg": {
-    "color": "#0f1620"
+    "img": "w3/man_15.jpg",
+    "pos": "50% 25%",
+    "dim": 0.3
    },
-   "t": [
-    {
-     "top": 200,
-     "s": "pick one.<br>they're real and up to<br>3,000 years old",
-     "k": "box"
-    },
-    {
-     "top": 520,
-     "s": "first instinct only",
-     "k": "smdk"
-    }
-   ],
-   "pics": [
-    {
-     "img": "met/met_566845.jpg",
-     "x": 40,
-     "y": 760,
-     "w": 320,
-     "h": 420,
-     "label": "1"
-    },
-    {
-     "img": "met/met_243490.jpg",
-     "x": 380,
-     "y": 760,
-     "w": 320,
-     "h": 420,
-     "label": "2"
-    },
-    {
-     "img": "met/met_243567.jpg",
-     "x": 720,
-     "y": 760,
-     "w": 320,
-     "h": 420,
-     "label": "3"
-    }
-   ]
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:820px;text-align:center;color:#fff;font:600 64px/1.25 TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">A man's birth month<br>says everything about him.</div>"
   },
   {
    "bg": {
-    "color": "#0f1620"
+    "img": "w3/man_2.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
    },
-   "pics": [
-    {
-     "img": "met/met_566845.jpg",
-     "x": 140,
-     "y": 330,
-     "w": 800,
-     "h": 760
-    }
-   ],
-   "t": [
-    {
-     "top": 150,
-     "s": "1: an eye of horus amulet",
-     "k": "box"
-    },
-    {
-     "top": 1120,
-     "s": "egypt, about 1080–664 bce · egyptians wore it for protection and healing",
-     "k": "plsm"
-    },
-    {
-     "top": 1260,
-     "s": "someone's energy has been draining you. this week, protect your peace: fewer explanations, firmer boundaries. not everyone gets access to you.",
-     "k": "sm"
-    },
-    {
-     "top": 1760,
-     "s": "the metropolitan museum of art · public domain",
-     "k": "cr"
-    }
-   ]
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">January</div><div style=\"font:600 56px/1.32 TT\">Looks cold. Isn't. He just doesn't waste words on people who won't stay. Works like the world depends on him, and for his family it usually does. He'll never say it first, but he proves it every day.</div></div>"
   },
   {
    "bg": {
-    "color": "#0f1620"
+    "img": "w3/man_5.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
    },
-   "pics": [
-    {
-     "img": "met/met_243490.jpg",
-     "x": 140,
-     "y": 330,
-     "w": 800,
-     "h": 760
-    }
-   ],
-   "t": [
-    {
-     "top": 150,
-     "s": "2: a gold snake ring",
-     "k": "box"
-    },
-    {
-     "top": 1120,
-     "s": "rome, 1st century ce · romans wore snakes as a sign of renewal: a snake sheds its skin and starts again",
-     "k": "plsm"
-    },
-    {
-     "top": 1260,
-     "s": "you're shedding an old version of yourself. it feels uncomfortable because it's working. let this week be your fresh start.",
-     "k": "sm"
-    },
-    {
-     "top": 1760,
-     "s": "the metropolitan museum of art · public domain",
-     "k": "cr"
-    }
-   ]
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">February</div><div style=\"font:600 56px/1.32 TT\">The smartest guy in the room who acts like he isn't. Needs his space, then wonders why you gave it to him. Falls for minds, not faces. If he sends you a song, that's a love letter.</div></div>"
   },
   {
    "bg": {
-    "color": "#0f1620"
+    "img": "w3/man_1.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
    },
-   "pics": [
-    {
-     "img": "met/met_243567.jpg",
-     "x": 140,
-     "y": 330,
-     "w": 800,
-     "h": 760
-    }
-   ],
-   "t": [
-    {
-     "top": 150,
-     "s": "3: a gold ring with a red stone",
-     "k": "box"
-    },
-    {
-     "top": 1120,
-     "s": "greece, 5th century bce · a red stone the ancient world tied to courage and passion",
-     "k": "plsm"
-    },
-    {
-     "top": 1260,
-     "s": "be brave about something you want: a person, a job, a big ask. the courage you need is already in you this week.",
-     "k": "sm"
-    },
-    {
-     "top": 1760,
-     "s": "the metropolitan museum of art · public domain",
-     "k": "cr"
-    }
-   ]
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">March</div><div style=\"font:600 56px/1.32 TT\">A soft heart hidden behind jokes. Remembers the little thing you said months ago. Gets hurt easily and never shows it. He doesn't want a perfect woman, just one who stays.</div></div>"
   },
   {
    "bg": {
-    "color": "#0f1620"
+    "img": "w3/man_13.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
    },
-   "pics": [
-    {
-     "img": "met/met_566845.jpg",
-     "x": 40,
-     "y": 1080,
-     "w": 320,
-     "h": 420,
-     "radius": 24
-    },
-    {
-     "img": "met/met_243490.jpg",
-     "x": 380,
-     "y": 1080,
-     "w": 320,
-     "h": 420,
-     "radius": 24
-    },
-    {
-     "img": "met/met_243567.jpg",
-     "x": 720,
-     "y": 1080,
-     "w": 320,
-     "h": 420,
-     "radius": 24
-    }
-   ],
-   "t": [
-    {
-     "top": 400,
-     "s": "which one<br>did you pick?",
-     "k": "big"
-    },
-    {
-     "top": 720,
-     "s": "comment 1, 2 or 3 👇<br>and save it for later",
-     "k": "sm"
-    },
-    {
-     "top": 1600,
-     "s": "DM me SUSSA 🔮<br>for your free reading",
-     "k": "box"
-    }
-   ]
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">April</div><div style=\"font:600 56px/1.32 TT\">Says what he thinks, thinks about it later. Competitive about everything, even board games. Angry fast, over it faster. When he loves you, the whole world knows.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_6.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">May</div><div style=\"font:600 56px/1.32 TT\">Slow to fall, impossible to lose. Good food, good music, one woman. He'll build you a home with his own hands. Just don't rush him, and never lie to him.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/yman_11.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">June</div><div style=\"font:600 56px/1.32 TT\">Funny, curious, never quiet. Talks to everyone, opens up to almost no one. Changes his mind three times a day, but never about you. Keep up with him and he's yours.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_14.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">July</div><div style=\"font:600 56px/1.32 TT\">Protects the people he loves like a guard dog. Moody, sweet, still close to his mother. Remembers your bad day and shows up with food. Wants a family more than he admits.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_8.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">August</div><div style=\"font:600 56px/1.32 TT\">Walks in like he owns the place, and somehow everyone lets him. Generous with his time, money and compliments. Needs to be admired, gives back twice. Hurt his pride and the door closes.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_11.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">September</div><div style=\"font:600 56px/1.32 TT\">Notices the one thing you hoped he wouldn't. Plans everything, even the surprise. A quiet critic and a loyal partner. He shows love by fixing your problems before you ask.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_9.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">October</div><div style=\"font:600 56px/1.32 TT\">Charming without trying, and he knows it. Hates fights, still wins every debate. Dresses well, smells better. Falls for beauty, stays for peace.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_16.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">November</div><div style=\"font:600 56px/1.32 TT\">Says little, sees everything. Loves deeply, trusts slowly. If he lets you in, you get all of him. Betray him and you get nothing. Not even a goodbye.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_12.jpg",
+    "pos": "50% 25%",
+    "dim": 0.42
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:center;color:#fff;font-family:TT;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n              <div style=\"font:600 58px/1.2 TT;margin-bottom:56px\">December</div><div style=\"font:600 56px/1.32 TT\">Can't sit still. Plans a trip at midnight, leaves at dawn. Honest to the point of rude. Make him laugh, give him his freedom, and he'll always come back.</div></div>"
+  },
+  {
+   "bg": {
+    "img": "w3/man_15.jpg",
+    "pos": "50% 25%",
+    "blur": 10,
+    "dim": 0.55
+   },
+   "html": "<div style=\"position:absolute;left:80px;right:80px;top:640px;text-align:center;color:#fff;text-shadow:0 0 3px rgba(0,0,0,.9),0 2px 14px rgba(0,0,0,.7)\">\n                  <div style=\"font:700 70px/1.2 TT\">what month<br>is he? 👇</div><div style=\"font:500 46px/1.4 TT;margin-top:50px\">tag him and see if he agrees 😏</div>\n                  <div style=\"font:600 50px/1.35 TT;margin-top:120px\">DM me SUSSA 🔮<br>for your free reading</div></div>"
   }
  ]
 }
