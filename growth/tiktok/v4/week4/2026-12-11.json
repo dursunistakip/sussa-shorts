@@ -1,0 +1,204 @@
+{
+ "caption": "pick one: real 3,000-year-old amulets and your message for this week 🧿\nDM me SUSSA for your free reading 🔮\n\n#pickone #pickacard #ancientegypt #history #tarottok",
+ "slides": [
+  {
+   "bg": {
+    "color": "#0f1620"
+   },
+   "t": [
+    {
+     "top": 200,
+     "s": "pick one.<br>they're real and up to<br>3,000 years old",
+     "k": "box"
+    },
+    {
+     "top": 520,
+     "s": "first instinct only",
+     "k": "smdk"
+    }
+   ],
+   "pics": [
+    {
+     "img": "met/met_566845.jpg",
+     "x": 40,
+     "y": 760,
+     "w": 320,
+     "h": 420,
+     "label": "1"
+    },
+    {
+     "img": "met/met_243490.jpg",
+     "x": 380,
+     "y": 760,
+     "w": 320,
+     "h": 420,
+     "label": "2"
+    },
+    {
+     "img": "met/met_243567.jpg",
+     "x": 720,
+     "y": 760,
+     "w": 320,
+     "h": 420,
+     "label": "3"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "color": "#0f1620"
+   },
+   "pics": [
+    {
+     "img": "met/met_566845.jpg",
+     "x": 140,
+     "y": 330,
+     "w": 800,
+     "h": 760
+    }
+   ],
+   "t": [
+    {
+     "top": 150,
+     "s": "1: an eye of horus amulet",
+     "k": "box"
+    },
+    {
+     "top": 1120,
+     "s": "egypt, about 1080–664 bce · egyptians wore it for protection and healing",
+     "k": "plsm"
+    },
+    {
+     "top": 1260,
+     "s": "someone's energy has been draining you. this week, protect your peace: fewer explanations, firmer boundaries. not everyone gets access to you.",
+     "k": "sm"
+    },
+    {
+     "top": 1760,
+     "s": "the metropolitan museum of art · public domain",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "color": "#0f1620"
+   },
+   "pics": [
+    {
+     "img": "met/met_243490.jpg",
+     "x": 140,
+     "y": 330,
+     "w": 800,
+     "h": 760
+    }
+   ],
+   "t": [
+    {
+     "top": 150,
+     "s": "2: a gold snake ring",
+     "k": "box"
+    },
+    {
+     "top": 1120,
+     "s": "rome, 1st century ce · romans wore snakes as a sign of renewal: a snake sheds its skin and starts again",
+     "k": "plsm"
+    },
+    {
+     "top": 1260,
+     "s": "you're shedding an old version of yourself. it feels uncomfortable because it's working. let this week be your fresh start.",
+     "k": "sm"
+    },
+    {
+     "top": 1760,
+     "s": "the metropolitan museum of art · public domain",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "color": "#0f1620"
+   },
+   "pics": [
+    {
+     "img": "met/met_243567.jpg",
+     "x": 140,
+     "y": 330,
+     "w": 800,
+     "h": 760
+    }
+   ],
+   "t": [
+    {
+     "top": 150,
+     "s": "3: a gold ring with a red stone",
+     "k": "box"
+    },
+    {
+     "top": 1120,
+     "s": "greece, 5th century bce · a red stone the ancient world tied to courage and passion",
+     "k": "plsm"
+    },
+    {
+     "top": 1260,
+     "s": "be brave about something you want: a person, a job, a big ask. the courage you need is already in you this week.",
+     "k": "sm"
+    },
+    {
+     "top": 1760,
+     "s": "the metropolitan museum of art · public domain",
+     "k": "cr"
+    }
+   ]
+  },
+  {
+   "bg": {
+    "color": "#0f1620"
+   },
+   "pics": [
+    {
+     "img": "met/met_566845.jpg",
+     "x": 40,
+     "y": 1080,
+     "w": 320,
+     "h": 420,
+     "radius": 24
+    },
+    {
+     "img": "met/met_243490.jpg",
+     "x": 380,
+     "y": 1080,
+     "w": 320,
+     "h": 420,
+     "radius": 24
+    },
+    {
+     "img": "met/met_243567.jpg",
+     "x": 720,
+     "y": 1080,
+     "w": 320,
+     "h": 420,
+     "radius": 24
+    }
+   ],
+   "t": [
+    {
+     "top": 400,
+     "s": "which one<br>did you pick?",
+     "k": "big"
+    },
+    {
+     "top": 720,
+     "s": "comment 1, 2 or 3 👇<br>and save it for later",
+     "k": "sm"
+    },
+    {
+     "top": 1600,
+     "s": "DM me SUSSA 🔮<br>for your free reading",
+     "k": "box"
+    }
+   ]
+  }
+ ]
+}
