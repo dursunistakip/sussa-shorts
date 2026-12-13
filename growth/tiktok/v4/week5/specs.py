@@ -8,7 +8,7 @@ W3 = 'w3/'
 ASSET = 'file:///' + os.path.abspath(os.path.join(HERE, '..', '..', 'assets', 'real', 'w3')).replace('\\', '/') + '/'
 posts = {}
 
-# ------------------------------------------------------------------ 12-14  zodiac couples as love stories (ref: "zodiac signs as love stories", 132K likes)
+# ------------------------------------------------------------------ 12-13  zodiac couples as love stories (ref: "zodiac signs as love stories", 132K likes)
 # One warm sunset scene cut into 3 bands on every slide; only the words change: her sign / one line / his sign.
 BANDS = [("cpl2_1", "50% 62%", 0), ("cpl_16", "50% 45%", 0), ("cpl_17", "62% 70%", 1)]   # 3rd flipped so he stands on the right, under "<sign> man"
 OUT = "text-shadow:0 0 2px #000,0 0 2px #000,0 0 4px #000,0 3px 14px rgba(0,0,0,.65)"
@@ -39,7 +39,7 @@ couples = [
  ("scorpio woman", "opposites who<br>can't stay away", "taurus man"),
  ("taurus woman", "slow love,<br>built to last", "virgo man"),
 ]
-posts["2026-12-14"] = ({
+posts["2026-12-13"] = ({
   "caption": "you checked their sign first, didn't you 🫠\nDM me SUSSA for your free reading 🔮\n\n#zodiac #astrology #zodiaccouples #compatibility #lovestory",
   "slides": [triptych(mid="zodiac couples<br>as love stories", mid_size=84)]
             + [triptych(*c) for c in couples]
@@ -49,7 +49,7 @@ posts["2026-12-14"] = ({
   "Ses: yavaş, romantik ve trend olan bir parça (ör. sinematik piyano/indie aşk şarkısı).\n"
   "Sabit yorum: \"which couple should I do next? drop your signs 👇\"")
 
-# ------------------------------------------------------------------ 12-15  pair lists on paper (ref: TOXIC MATCH / TWIN FLAMES, 209K likes, 20.6K shares)
+# ------------------------------------------------------------------ 12-14  pair lists on paper (ref: TOXIC MATCH / TWIN FLAMES, 209K likes, 20.6K shares)
 # Pairs follow real aspect geometry so astrology people can't call it random: squares = toxic, trines = twin flames,
 # quincunx = endless drama, sextiles = soulmates, oppositions = can't stay away.
 PAPER = f"""<div style="position:absolute;inset:0;background:url({ASSET}paper_7.jpg) 50% 50%/cover"></div>
@@ -79,7 +79,7 @@ END = {"bg": {"color": "#ddd"}, "html": PAPER + """
     <div style="font:500 80px/1.2 Gar">which list<br>are you two on?</div>
     <div style="font:400 50px/1.4 GarI;color:#55504a;margin-top:60px">send it to them 👀</div>
     <div style="font:500 54px/1.35 Gar;margin-top:170px">DM me SUSSA 🔮<br><span style="font:400 42px/1.4 GarI">for your free reading</span></div></div>"""}
-posts["2026-12-15"] = ({
+posts["2026-12-14"] = ({
   "caption": "which list are you two on? 👀\nDM me SUSSA for your free reading 🔮\n\n#zodiac #astrology #compatibility #zodiacsigns #twinflame",
   "slides": [paper("TOXIC MATCH", TOXIC), paper("TWIN FLAMES", TWIN), paper("ENDLESS DRAMA", DRAMA),
              paper("SOULMATES", SOUL), paper("CAN'T STAY AWAY", AWAY, "opposite signs, same pull"), END]},
@@ -88,6 +88,10 @@ posts["2026-12-15"] = ({
   "Görsel: Pixabay lisanslı kâğıt dokusu + ışık/gölge. Metinler bizim.\n"
   "Ses: sakin ama gerilimli trend bir parça.\n"
   "Sabit yorum: \"tag the one you're toxic with 😭\"")
+
+import sys; sys.path.insert(0, HERE)
+from posts_b import build
+posts.update(build(ASSET))
 
 for key, (spec, label) in posts.items():
     json.dump(spec, open(os.path.join(HERE, key + ".json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
